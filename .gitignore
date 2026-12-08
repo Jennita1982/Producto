@@ -1,0 +1,12 @@
+# Configuracion local de IntelliJ
+.idea/
+
+# Archivos compilados de Java
+ *.class
+
+# Archivos generados por Maven
+target/
+
+# Archivos del sitema
+.DS_Store
+Thumbs.db
